@@ -1,0 +1,18 @@
+Bashscripting
+ cd into the right folder depending on your device
+bring up your VM "vagrant up scriptnox
+sudo -i
+mkdir /opt/scripts
+cd /opt/scripts
+install vim "yum install vim -y
+vim firstscript.sh
+First in the script should be #!/bin/bash
+Before running a script make sure you are in its relative path "./fistscript.sh"
+check file permission "ls -l"
+add root the executable rights "chmod +x firstscript.sh"
+Run the script again
+
+####################################################################################################
+#USINF AI APPROACH
+USING CHATGPT "write a bash script to install httpd package, start the httpd serveice, download html (https://www.tooplate.com/zip-templates/2098_health.zip) template from tooplate.com , unzip it and deploy to /var/www/html. at the end restart the httpd service and check the status of the httpd service". echo the public ip address to view the new deployed website template
+
